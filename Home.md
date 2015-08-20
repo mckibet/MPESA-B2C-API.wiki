@@ -69,7 +69,7 @@ The gateway is bundled into a Apache Tomcat container to speed up the deployment
 Go to the link below to download:
 
 ```
-https://bitbucket.org/mckibet/mpesa-b2c/downloads/argent-gw.7z
+https://www.dropbox.com/s/tqif35cqu4rm4yx/argent-gw.7z?dl=0
 ```
 
 # Pre-requisites
