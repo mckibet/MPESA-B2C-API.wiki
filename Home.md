@@ -86,7 +86,7 @@ https://www.dropbox.com/s/tqif35cqu4rm4yx/argent-gw.7z?dl=0
 # Configurations
 We'll cover some of the important configurations below. 
 
-NOTE: Values used below DO NOT represent the actual parameter values but are meant to guide.
+NOTE: Values used DO NOT represent the actual parameter values but are meant to guide.
  
 ## Database 
 ```
